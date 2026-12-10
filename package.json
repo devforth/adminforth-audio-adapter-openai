@@ -4,6 +4,9 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/devforth/adminforth-audio-adapter-openai.git"
@@ -26,14 +29,14 @@
   "license": "MIT",
   "description": "AdminForth audio adapter for OpenAI speech-to-text and text-to-speech.",
   "dependencies": {
-    "openai": "^7.53.0"
+    "openai": "^7.68.0"
   },
   "devDependencies": {
-    "@types/node": "latest",
-    "adminforth": "^4.7.3",
-    "semantic-release": "^24.2.1",
+    "@types/node": "^22.20.7",
+    "adminforth": "^4.28.3",
+    "semantic-release": "^25.0.9",
     "semantic-release-slack-bot": "^4.0.2",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   },
   "release": {
     "plugins": [
