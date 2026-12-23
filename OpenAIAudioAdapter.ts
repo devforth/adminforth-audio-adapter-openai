@@ -256,7 +256,7 @@ export class OpenAIAudioAdapter
       throw new Error("Audio MIME type is required");
     }
 
-    if (!AUDIO_MIME_TYPES.has(input.mimeType)) {
+    if (!AUDIO_MIME_TYPES.has(input.mimeType.replace("/x-", "/"))) {
       throw new Error(`Unsupported audio MIME type: ${input.mimeType}`);
     }
   }
